@@ -3,33 +3,230 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Souza Autocar | Estética Automotiva</title>
-    <meta name="description" content="Cuide do seu veículo com qualidade e atenção aos detalhes. Conheça os serviços da Souza Autocar."
+    <title>Souza Autocar | Lava-Rápido e Estética Automotiva</title>
+    <meta name="description" content="Cuide do seu veículo com qualidade e atenção aos detalhes. Conheça os serviços da Souza Autocar em Caucaia do Alto, Cotia-SP.">
+    <meta property="og:title" content="Souza Autocar | Lava-Rápido e Estética Automotiva">
+    <meta property="og:description" content="Lava-rápido em Caucaia do Alto, Cotia-SP. Peça seu orçamento pelo WhatsApp.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
+
+    <!-- Faixa Promocional (Controlada automaticamente pelo JS até 20/12) -->
+    <div id="banner-promo" class="promo-bar">
+        <div class="container promo-bar-content">
+            <span class="badge-urgencia">VAGAS LIMITADAS POR DIA!</span>
+            <p><strong>BLACK DEZEMBRO SOUZA AUTOCAR:</strong> Condições especiais válidas até <strong>20/12</strong>!</p>
+        </div>
+    </div>
+
+    <!-- Cabeçalho -->
     <header class="header">
+        <div class="container header-content">
+            <a href="#inicio" class="logo">
+                <span class="logo-s">S</span>
+                <div class="logo-texto">
+                    <strong>SOUZA</strong>
+                    <span>AUTOCAR • LAVA-RÁPIDO</span>
+                </div>
+            </a>
 
-    <div class="container">
-        <a href="inicio" class="logo">
-        Souza Autocar
-        </a>
+            <nav class="menu">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#orcamento">Orçamento</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
 
-    <nav class="menu">
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#serviços">Serviços</a></li>
-            <li><a href="#contato>">Contato</a></li>
-        </ul>
-    </nav>
-    <a href="https://wa.mw/551191601871"
-    class="btn-orcamento"
-    target="_blank">
-    Solicitar Orcamento
-    </a>
-    
-    
+            <a href="#orcamento" class="btn-orcamento">
+                Solicitar Orçamento
+            </a>
+        </div>
+    </header>
+
+<main>
+    <!-- Seção Principal (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <span class="tag-destaque" id="tag-hero">CONDIÇÕES ESPECIAIS ATÉ 20/12</span>
+            <h1>Seu carro limpo, protegido e com brilho impecável.</h1>
+            <p>Atendimento dedicado em Caucaia do Alto, Cotia. Escolha o serviço ideal para o porte do seu veículo e garanta sua vaga pelo WhatsApp.</p>
+            <div class="hero-botoes">
+                <a href="#orcamento" class="btn-primario">Simular Orçamento no WhatsApp</a>
+                <a href="#servicos" class="btn-secundario">Ver Tabela de Valores</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container sobre-grid">
+            <div class="sobre-texto">
+                <span class="subtitulo">SOBRE NÓS</span>
+                <h2>Cuidado nos mínimos detalhes com o seu veículo</h2>
+                <p>Na <strong>Souza Autocar</strong>, tratamos cada carro com atenção especial, produtos adequados para cada superfície e agilidade no atendimento para você rodar sempre com conforto e segurança.</p>
+                <ul class="diferenciais">
+                    <li>Atendimento para Hatch, Sedan, Picape e SUV</li>
+                    <li>Agendamento rápido e sem burocracia pelo WhatsApp</li>
+                    <li>Localização acessível no Jardim Vitória, Caucaia do Alto</li>
+                </ul>
+            </div>
+            <div class="sobre-card">
+                <h3>Horário de Funcionamento</h3>
+                <p class="horario-destaque">Segunda a Sábado</p>
+                <p class="horario-horas">das 08h às 18h</p>
+                <hr>
+                <p class="endereco-card">Rua Acerola, 140 - Jardim Vitória<br>Caucaia do Alto, Cotia - SP</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços e Tabela de Preços -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <div class="secao-header">
+                <span class="subtitulo" id="subtitulo-servicos">TABELA PROMOCIONAL • ATÉ 20 DE DEZEMBRO</span>
+                <h2>Nossos Serviços</h2>
+                <p>Valores iniciais por categoria de veículo. Para sujeira pesada ou serviços específicos, solicite uma avaliação.</p>
+            </div>
+
+            <div class="cards-servicos">
+                <!-- Card 1: Ducha -->
+                <div class="card-servico">
+                    <div class="card-topo">
+                        <h3>Ducha</h3>
+                        <span class="selo-card promo-only">OFERTA</span>
+                    </div>
+                    <p class="card-desc">Lavagem externa completa para remover poeira, barro e devolver o brilho da lataria.</p>
+                    <span class="a-partir">A PARTIR DE</span>
+                    <ul class="lista-precos">
+                        <li><span>Hatch</span> <strong>R$ 30</strong></li>
+                        <li><span>Sedan</span> <strong>R$ 35</strong></li>
+                        <li><span>Picape</span> <strong>R$ 45</strong></li>
+                        <li><span>SUV</span> <strong>R$ 55</strong></li>
+                    </ul>
+                    <button type="button" class="btn-selecionar" data-servico="Ducha">
+                        Escolher Ducha
+                    </button>
+                </div>
+
+                <!-- Card 2: Limpeza Completa -->
+                <div class="card-servico destaque-card">
+                    <div class="card-topo">
+                        <h3>Limpeza Completa</h3>
+                        <span class="selo-card promo-only">MAIS PEDIDO</span>
+                    </div>
+                    <p class="card-desc">Lavagem externa detalhada + aspiração interna completa, limpeza de painel e acabamentos.</p>
+                    <span class="a-partir">A PARTIR DE</span>
+                    <ul class="lista-precos">
+                        <li><span>Hatch</span> <strong>R$ 45</strong></li>
+                        <li><span>Sedan</span> <strong>R$ 55</strong></li>
+                        <li><span>Picape</span> <strong>R$ 65</strong></li>
+                        <li><span>SUV</span> <strong>R$ 75</strong></li>
+                    </ul>
+                    <button type="button" class="btn-selecionar" data-servico="Limpeza Completa">
+                        Escolher Limpeza Completa
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Específica de Orçamento via WhatsApp -->
+    <section id="orcamento" class="orcamento">
+        <div class="container">
+            <div class="orcamento-box">
+                <div class="orcamento-info">
+                    <span class="subtitulo">ORÇAMENTO RÁPIDO</span>
+                    <h2>Peça seu orçamento direto no WhatsApp</h2>
+                    <p>Selecione o porte do seu carro e o serviço desejado. O sistema calcula o valor inicial e já monta a mensagem pronta para o <strong>Wilian Henrique</strong> confirmar sua vaga.</p>
+                    
+                    <div class="resumo-valor">
+                        <span>Estimativa inicial:</span>
+                        <strong id="valor-estimado" aria-live="polite">R$ 30,00</strong>
+                        <small id="aviso-promo-orcamento">*Valor promocional válido até 20/12 (sujeito à avaliação do estado do veículo).</small>
+                    </div>
+                </div>
+
+                <form id="form-orcamento" class="orcamento-form">
+                    <div class="campo">
+                        <label for="porte-veiculo">Porte do Veículo *</label>
+                        <select id="porte-veiculo" required>
+                            <option value="Hatch">Hatch</option>
+                            <option value="Sedan">Sedan</option>
+                            <option value="Picape">Picape</option>
+                            <option value="SUV">SUV</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="tipo-servico">Serviço Desejado *</label>
+                        <select id="tipo-servico" required>
+                            <option value="Ducha">Ducha</option>
+                            <option value="Limpeza Completa">Limpeza Completa</option>
+                            <option value="Outro / Avaliação">Outro serviço (Higienização, Polimento, etc.)</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="modelo-carro">Modelo do Carro (opcional)</label>
+                        <input type="text" id="modelo-carro" maxlength="60" placeholder="Ex: Onix, Civic, Hilux, Compass...">
+                    </div>
+
+                    <div class="campo">
+                        <label for="preferencia-dia">Preferência de Dia / Período (opcional)</label>
+                        <input type="text" id="preferencia-dia" maxlength="80" placeholder="Ex: Sábado pela manhã, hoje à tarde...">
+                    </div>
+
+                    <button type="submit" class="btn-whatsapp-submit">
+                        Enviar Orçamento no WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+    <!-- Contato e Rodapé -->
+    <footer id="contato" class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3 class="footer-logo">SOUZA AUTOCAR</h3>
+                <p>Lava-rápido e cuidados automotivos com qualidade e confiança.</p>
+            </div>
+            <div>
+                <h4>Contato</h4>
+                <p>WhatsApp: <a href="https://wa.me/5511991601871" target="_blank" rel="noopener noreferrer">(11) 99160-1871</a> (Wilian Henrique)</p>
+                <p>Seg a Sáb: 08h às 18h</p>
+            </div>
+            <div>
+                <h4>Endereço</h4>
+                <p>Rua Acerola, 140 - Jardim Vitória</p>
+                <p>Caucaia do Alto, Cotia - SP</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Souza Autocar - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante do WhatsApp -->
+<a href="https://wa.me/5511991601871?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20na%20Souza%20Autocar."
+class="whatsapp-flutuante"
+target="_blank"
+rel="noopener noreferrer"
+aria-label="Solicitar orçamento pelo WhatsApp (abre em nova aba)">
+ <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false">
+     <path fill="currentColor" d="M16.04 3C8.84 3 3 8.83 3 16.02c0 2.3.6 4.54 1.74 6.52L3 29l6.6-1.73a13 13 0 0 0 6.44 1.64h.01C23.24 28.91 29 23.08 29 15.9 29 12.45 27.66 9.2 25.2 6.76A12.9 12.9 0 0 0 16.04 3Zm0 23.5h-.01a10.8 10.8 0 0 1-5.5-1.5l-.4-.23-3.9 1.02 1.04-3.8-.26-.4a10.7 10.7 0 0 1-1.65-5.7c0-5.95 4.86-10.8 10.83-10.8 2.9 0 5.6 1.12 7.64 3.17a10.7 10.7 0 0 1 3.17 7.64c0 5.96-4.86 10.8-10.86 10.8Zm5.94-8.1c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.74.16-.22.33-.85 1.06-1.04 1.28-.19.22-.38.25-.7.08-.33-.16-1.38-.51-2.62-1.62-.97-.86-1.62-1.93-1.8-2.25-.2-.33-.02-.5.14-.66.15-.15.33-.38.5-.57.16-.2.22-.33.33-.55.1-.22.05-.41-.03-.58-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.58.08-.88.41-.3.33-1.15 1.12-1.15 2.74s1.18 3.18 1.34 3.4c.16.22 2.32 3.54 5.62 4.97.78.34 1.4.54 1.88.69.79.25 1.5.22 2.07.13.63-.1 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.14-.3-.22-.63-.38Z"/>
+ </svg>
+ <span class="whatsapp-texto">Orçamento</span>
+</a>
+
 </body>
 </html>
